@@ -1,1 +1,163 @@
-IyBSNFBUT1Ig4oCUIGEgcHJpdmFjeSArIGN5YmVyc2VjdXJpdHkgYnVpbGQgb2YgS2FsaSBMaW51eAoKQSBjdXN0b20gS2FsaSBMaW51eCBsaXZlIElTTzogS2FsaSdzIHNlY3VyaXR5IHRvb2xzZXQsIGEgcmVhbCBwcml2YWN5CmxvYWRvdXQsIGFuZCBhIHN0cmljdCBoYWNrZXItZ3JlZW4tb24tdGVybWluYWwtYmxhY2sgdGhlbWUgZXZlcnl3aGVyZSDigJQKYm9vdCBtZW51LCBib290IHNwbGFzaCwgZGVza3RvcCwgYW5kIHRlcm1pbmFsLgoKTmFtZWQgKipSNFBUT1IqKiAoSGF5ZGVuJ3MgcGljaywgMjAyNi0xMS0yOCkg4oCUIHRoYXQncyB3aGF0IHRoZSBHUlVCCmJvb3QgbWVudSBhbmQgUGx5bW91dGggc3BsYXNoIHNob3csIGFuZCB0aGUgYnVpbGQgdmFyaWFudCBpcyBgcjRwdG9yYC4KVG8gcmVuYW1lIGl0IGxhdGVyLCBlZGl0IGB0aXRsZS10ZXh0YCBpbiB0aGUgR1JVQiB0aGVtZSBhbmQgdGhlCmBJbWFnZS5UZXh0YCBsaW5lIGluIHRoZSBQbHltb3V0aCBzY3JpcHQsIHBsdXMgdGhlIHZhcmlhbnQgZm9sZGVyIG5hbWUuCgojIyBUaGUgbG9vawoKLSBQYWxldHRlOiBgIzAwZmY0MWAgKGhhY2tlciBncmVlbikgb24gYCMwMDAwMDBgICh0ZXJtaW5hbCBibGFjayksCiAgZGltIGdyZWVuIGAjMDA3MDFhYCBmb3IgaW5hY3RpdmUgZWxlbWVudHMKLSBHUlVCIGJvb3QgbWVudSB0aGVtZSwgUGx5bW91dGggYm9vdCBzcGxhc2gsIFhGQ0UgZGVza3RvcCB3YWxscGFwZXIsCiAgWEZDRSBUZXJtaW5hbCBjb2xvciBzY2hlbWUgKyBkZWZhdWx0cywgS2FsaS1EYXJrIEdUSyB0aGVtZSwgZ3JlZW4KICB6c2ggcHJvbXB0IGZvciBuZXcgdXNlcnMKCiMjIFdoYXQncyBpbnNpZGUKCioqQ3liZXJzZWN1cml0eSoqIOKAlCBLYWxpJ3MgZGVmYXVsdCBsaXZlIHRvb2xzZXQgcGx1cyBga2FsaS10b29scy10b3AxMGAKKG5tYXAsIFdpcmVzaGFyaywgTWV0YXNwbG9pdCwgQnVycCBTdWl0ZSwgc3FsbWFwLCBKb2huLCBIeWRyYSwgQWlyY3JhY2stbmcsClJlc3BvbmRlci1jbGFzcyB0b29scykgYW5kIGBzZWNsaXN0c2Agd29yZGxpc3RzLgoKKipQcml2YWN5KioKLSBUb3IsIFRvciBCcm93c2VyIGxhdW5jaGVyLCB0b3Jzb2NrcywgcHJveHljaGFpbnM0LCBPbmlvblNoYXJlCi0gV2lyZUd1YXJkICsgT3BlblZQTiAod2l0aCBOZXR3b3JrTWFuYWdlciBwbHVnaW5zKSwgZG5zY3J5cHQtcHJveHkKICAoZW5jcnlwdGVkIEROUywgZW5hYmxlZCBhdCBib290KQotIFJhbmRvbWl6ZWQgTUFDIGFkZHJlc3NlcyBvbiBXaS1GaSBhbmQgRXRoZXJuZXQgKE5ldHdvcmtNYW5hZ2VyIGNvbmZpZykKLSBLZWVQYXNzWEMsIEdudVBHLCBMVUtTL2NyeXB0c2V0dXAsIFp1bHVDcnlwdCAob3BlbnMgVmVyYUNyeXB0IHZvbHVtZXMpLAogIHB3Z2VuLCBkaWNld2FyZQotIG1hdDIgKyBFeGlmVG9vbCAoc3RyaXAgZmlsZSBtZXRhZGF0YSksIHNlY3VyZS1kZWxldGUsIEJsZWFjaEJpdAotIHVmdyBmaXJld2FsbDogZW5hYmxlZCBhdCBib290LCBkZWZhdWx0IGRlbnkgaW5jb21pbmcKLSBGaXJlZm94IEVTUiBwb2xpY2llczogdGVsZW1ldHJ5L1BvY2tldC9zdHVkaWVzIG9mZiwgdHJhY2tpbmcKICBwcm90ZWN0aW9uIG9uLCBIVFRQUy1vbmx5IGZvcmNlZCwgbm8gbG9naW4gc2F2aW5nIGJ5IGRlZmF1bHQKLSBGaXJlamFpbCBzYW5kYm94aW5nLCBQaWRnaW4gKyBPVFIgZm9yIGVuY3J5cHRlZCBjaGF0CgpUb3IgaXMgaW5zdGFsbGVkIGJ1dCAqKm5vdCoqIGF1dG8tc3RhcnRlZC4gU3RhcnQgaXQgd2hlbiB5b3Ugd2FudCBpdDoKYHN1ZG8gc3lzdGVtY3RsIHN0YXJ0IHRvcmAsIHRoZW4gcnVuIGFwcHMgdGhyb3VnaCBgdG9yc29ja3NgIG9yCmBwcm94eWNoYWluczRgLgoKIyMgSG9uZXN0IGxpbWl0cwoKLSBUaGlzIGlzIGEgaGFyZGVuZWQgS2FsaSwgbm90IFRhaWxzIG9yIFdob25peC4gSXQgZG9lcyBub3Qgcm91dGUgYWxsCiAgdHJhZmZpYyB0aHJvdWdoIFRvciBieSBkZWZhdWx0LCBhbmQgbm8gT1MgbWFrZXMgeW91IGFub255bW91cyBieQogIGl0c2VsZiDigJQgaXQgZ2l2ZXMgeW91IHRoZSB0b29scyBhbmQgc2FuZSBkZWZhdWx0cy4KLSBBIGxpdmUgSVNPIGlzIGFtbmVzaWM6IHdpdGhvdXQgYSBwZXJzaXN0ZW5jZSBwYXJ0aXRpb24sIG5vdGhpbmcgaXMKICBzYXZlZCBiZXR3ZWVuIHJlYm9vdHMuIFRoYXQncyBhIHByaXZhY3kgZmVhdHVyZTsgaWYgeW91IHdhbnQgc3RvcmFnZSwKICBzZXQgdXAgKiplbmNyeXB0ZWQgcGVyc2lzdGVuY2UqKiBvbiB0aGUgVVNCIGFmdGVyIGZsYXNoaW5nIChLYWxpIGRvY3MKICBjb3ZlciB0aGlzKSBzbyB3aGF0IHlvdSBrZWVwIGlzIGVuY3J5cHRlZCBhdCByZXN0LgotIFRvciBCcm93c2VyIGxhdW5jaGVyIGRvd25sb2FkcyB0aGUgYWN0dWFsIGJyb3dzZXIgb24gZmlyc3QgcnVuCiAgKG5lZWRzIGludGVybmV0IG9uY2UpLgotIGBzZWNsaXN0c2AgaXMgaHVuZHJlZHMgb2YgTUIuIERlbGV0ZSB0aGUgbGFzdCBsaW5lIG9mCiAgYG92ZXJsYXkva2FsaS1jb25maWcvdmFyaWFudC1yNHB0b3IvcGFja2FnZS1saXN0cy9zZWN1cml0eS5saXN0LmNocm9vdGAKICBiZWZvcmUgYnVpbGRpbmcgaWYgeW91IHdhbnQgYSBzbGltbWVyIElTTy4KCiMjIEhvdyBpdCdzIGJ1aWx0CgpVc2VzIEthbGkncyBvZmZpY2lhbCBsaXZlLWJ1aWxkIHN5c3RlbSDigJQgdGhlIHNhbWUgb25lIHRoZSBLYWxpIHRlYW0KYnVpbGRzIHJlbGVhc2VzIHdpdGg6CltLYWxpIGRvY3Mg4oCUIENyZWF0aW5nIGEgQ3VzdG9tIEthbGkgSVNPXShodHRwczovL3d3dy5rYWxpLm9yZy9kb2NzL2RldmVsb3BtZW50L2xpdmUtYnVpbGQtYS1jdXN0b20ta2FsaS1pc28vKQoKVGhlIGBvdmVybGF5L2AgZm9sZGVyIGluIHRoaXMgcHJvamVjdCBtaXJyb3JzIHRoZSBga2FsaS1saXZlL2AgcmVwbwpsYXlvdXQuIFlvdSBjb3B5IGl0IG92ZXIgYSBmcmVzaCBjbG9uZSwgY3JlYXRlIHRoZSBgaGFja2VyYCB2YXJpYW50CmZyb20gdGhlIGRlZmF1bHQgb25lLCBkcm9wIGluIHRoZSBleHRyYSBwYWNrYWdlIGxpc3RzLCBhbmQgcnVuCmBidWlsZC5zaGAuIFRoZSBvdmVybGF5IGNvbnRhaW5zOgoKLSBga2FsaS1jb25maWcvY29tbW9uL2luY2x1ZGVzLmNocm9vdC9gIOKAlCB0aGVtZSBmaWxlcywgd2FsbHBhcGVyLAogIE5ldHdvcmtNYW5hZ2VyICsgRmlyZWZveCBwcml2YWN5IGNvbmZpZ3MsIGRlZmF1bHQgdXNlciBzZXR0aW5ncwotIGBrYWxpLWNvbmZpZy9jb21tb24vaG9va3MvYCDigJQgYDA1MC1oYWNrZXItdGhlbWUuY2hyb290YCAoYWN0aXZhdGVzCiAgR1JVQi9QbHltb3V0aCB0aGVtZXMsIGdyZWVuIHByb21wdCkgYW5kIGAwNjAtcHJpdmFjeS5jaHJvb3RgCiAgKGZpcmV3YWxsICsgZW5jcnlwdGVkIEROUyBhdCBib290KS4gSWYgeW91ciBjbG9uZSBwdXRzIGhvb2tzIGluIGEKICBgaG9va3MvbGl2ZS9gIHN1YmZvbGRlciwgbW92ZSB0aGVtIHRoZXJlIGluc3RlYWQuCi0gYGthbGktY29uZmlnL3ZhcmlhbnQtcjRwdG9yL3BhY2thZ2UtbGlzdHMvYCDigJQgZXh0cmEgcGFja2FnZXM6CiAgYGhhY2tlcmAgKGV5ZSBjYW5keSksIGBwcml2YWN5YCwgYHNlY3VyaXR5YAoKIyMgQnVpbGQgcm91dGUgQSDigJQgS2FsaSBWTSAod2hhdCBLYWxpJ3MgZG9jcyByZWNvbW1lbmQpCgpPbiBhbnkgbWFjaGluZSB3aXRoIGEgS2FsaSBWTSAoVmlydHVhbEJveC9WTXdhcmUsIH40MCBHQiBkaXNrKToKCmBgYGJhc2gKc3VkbyBhcHQgdXBkYXRlICYmIHN1ZG8gYXB0IGluc3RhbGwgLXkgZ2l0IGxpdmUtYnVpbGQgY2RlYm9vdHN0cmFwIGN1cmwKZ2l0IGNsb25lIGh0dHBzOi8vZ2l0bGFiLmNvbS9rYWxpbGludXgvYnVpbGQtc2NyaXB0cy9rYWxpLWxpdmUuZ2l0CmNkIGthbGktbGl2ZQpjcCAtciBrYWxpLWNvbmZpZy92YXJpYW50LWRlZmF1bHQga2FsaS1jb25maWcvdmFyaWFudC1yNHB0b3IKIyBjb3B5IHRoaXMgcHJvamVjdCdzIG92ZXJsYXkvIG92ZXIgdGhlIGthbGktbGl2ZSBmb2xkZXIsIG1lcmdpbmcKLi9idWlsZC5zaCAtLXZhcmlhbnQgcjRwdG9yIC0tdmVyYm9zZQpgYGAKClJ1biBgLi9idWlsZC5zaCAtLWhlbHBgIGZpcnN0IHRvIGNvbmZpcm0gdGhlIGZsYWdzIG9uIHlvdXIgY2xvbmUuClRoZSBmaW5pc2hlZCBJU08gbGFuZHMgaW4gYGltYWdlcy9gLgoKIyMgQnVpbGQgcm91dGUgQiDigJQgeW91ciBaaW1hT1Mgc2VydmVyIChEb2NrZXIpCgpZb3VyIHNlcnZlciBxdWlyayBhcHBsaWVzOiBEb2NrZXIgbmVlZHMgYHN1ZG9gLCBhbmQgYC9EQVRBYCBpc24ndAp3cml0YWJsZSBieSB5b3VyIHVzZXIsIHNvIG1ha2UgdGhlIGZvbGRlciB3aXRoIHN1ZG8gYW5kIGNob3duIGl0IGZpcnN0LgpSdW4gYHN1ZG8gLXZgIGJlZm9yZSBwYXN0aW5nIGFueXRoaW5nIG11bHRpLWxpbmUuCgpgYGBiYXNoCnN1ZG8gbWtkaXIgLXAgfi9rYWxpLWJ1aWxkICYmIHN1ZG8gY2hvd24gLVIgdHJpcGxlZGlubyB+L2thbGktYnVpbGQKc3VkbyBkb2NrZXIgcnVuIC0tcHJpdmlsZWdlZCAtaXQgLS1uYW1lIGthbGktYnVpbGQgLXYgfi9rYWxpLWJ1aWxkOi9idWlsZCBrYWxpbGludXgva2FsaS1yb2xsaW5nIGJhc2gKYGBgCgpJbnNpZGUgdGhlIGNvbnRhaW5lcjoKCmBgYGJhc2gKYXB0IHVwZGF0ZSAmJiBhcHQgaW5zdGFsbCAteSBnaXQgbGl2ZS1idWlsZCBjZGVib290c3RyYXAgY3VybApjZCAvYnVpbGQKZ2l0IGNsb25lIGh0dHBzOi8vZ2l0bGFiLmNvbS9rYWxpbGludXgvYnVpbGQtc2NyaXB0cy9rYWxpLWxpdmUuZ2l0CmNkIGthbGktbGl2ZQpjcCAtciBrYWxpLWNvbmZpZy92YXJpYW50LWRlZmF1bHQga2FsaS1jb25maWcvdmFyaWFudC1yNHB0b3IKIyBjb3B5IHRoaXMgcHJvamVjdCdzIG92ZXJsYXkvIGNvbnRlbnRzIG92ZXIgdGhpcyBmb2xkZXIsIG1lcmdpbmcKLi9idWlsZC5zaCAtLXZhcmlhbnQgcjRwdG9yIC0tdmVyYm9zZQpgYGAKClRoZSBJU08gYXBwZWFycyBpbiBga2FsaS1saXZlL2ltYWdlcy9gIGluc2lkZSB0aGUgc2hhcmVkIGZvbGRlciwgc28KaXQncyB3YWl0aW5nIGF0IGB+L2thbGktYnVpbGQva2FsaS1saXZlL2ltYWdlcy9gIG9uIHRoZSBzZXJ2ZXIgd2hlbgp0aGUgY29udGFpbmVyIGV4aXRzLgoKRXhwZWN0IHRoZSBidWlsZCB0byBkb3dubG9hZCBzZXZlcmFsIEdCIGFuZCB0YWtlIGEgd2hpbGUgKHJvdWdoCmVzdGltYXRlOiAzMOKAkzkwIG1pbnV0ZXMgZGVwZW5kaW5nIG9uIGNvbm5lY3Rpb24gYW5kIENQVSwgfjI1IEdCIGZyZWUKc3BhY2UgdG8gYmUgc2FmZSkuCgojIyBBZnRlciB0aGUgYnVpbGQKCjEuIFRlc3QgdGhlIElTTyBpbiBhIFZNIGZpcnN0IOKAlCBjaGVjayB0aGUgR1JVQiB0aGVtZSwgYm9vdCBzcGxhc2gsCiAgIHdhbGxwYXBlciwgYW5kIHRoYXQgYSB0ZXJtaW5hbCBvcGVucyBncmVlbi1vbi1ibGFjay4KMi4gRmxhc2ggdG8gVVNCIHdpdGggQmFsZW5hIEV0Y2hlciBvciBgZGRgLCBvcHRpb25hbGx5IGFkZCBhbgogICBlbmNyeXB0ZWQgcGVyc2lzdGVuY2UgcGFydGl0aW9uLgozLiBGaXJzdCBib290IGNoZWNrczogYHN1ZG8gdWZ3IHN0YXR1c2AsIGNvbmZpcm0geW91ciBNQUMgYWRkcmVzcyBpcwogICByYW5kb21pemVkIG9uIFdpLUZpIChgaXAgbGlua2ApLCBhbmQgbGF1bmNoIFRvciBCcm93c2VyIG9uY2Ugd2hpbGUKICAgb25saW5lIHNvIGl0IGNhbiBkb3dubG9hZC4KCiMjIENoYW5naW5nIHRoaW5ncwoKLSAqKk1vcmUvZmV3ZXIgdG9vbHM6KiogZWRpdCB0aGUgdGhyZWUgZmlsZXMgaW4KICBgb3ZlcmxheS9rYWxpLWNvbmZpZy92YXJpYW50LXI0cHRvci9wYWNrYWdlLWxpc3RzL2AuCi0gKipEaWZmZXJlbnQgd2FsbHBhcGVyOioqIHJlcGxhY2UKICBgb3ZlcmxheS8uLi4vdXNyL3NoYXJlL2JhY2tncm91bmRzL2hhY2tlci1ncmVlbi5wbmdgIGFuZCB0aGUgR1JVQgogIHRoZW1lJ3MgYGJhY2tncm91bmQucG5nYCAoa2VlcCB0aGUgc2FtZSBmaWxlbmFtZXMpLgotICoqQ29sb3JzOioqIHRoZSBoZXggdmFsdWVzIGxpdmUgaW4gdGhlIEdSVUIgYHRoZW1lLnR4dGAsIHRoZQogIFBseW1vdXRoIGAuc2NyaXB0YCwgYEhhY2tlckdyZWVuLnRoZW1lYCwgYW5kIGB0ZXJtaW5hbHJjYC4K
+# R4PTOR — a privacy + cybersecurity build of Kali Linux
+
+A custom Kali Linux live ISO: Kali's security toolset, a real privacy
+loadout, and a strict hacker-green-on-terminal-black theme everywhere —
+boot menu, boot splash, desktop, and terminal.
+
+Named **R4PTOR** (Hayden's pick, 2026-11-28) — that's what the GRUB
+boot menu and Plymouth splash show, and the build variant is `r4ptor`.
+To rename it later, edit `title-text` in the GRUB theme and the
+`Image.Text` line in the Plymouth script, plus the variant folder name.
+
+## The look
+
+- Palette: `#00ff41` (hacker green) on `#000000` (terminal black),
+  dim green `#00701a` for inactive elements
+- GRUB boot menu theme, Plymouth boot splash, XFCE desktop wallpaper,
+  XFCE Terminal color scheme + defaults, Kali-Dark GTK theme, green
+  zsh prompt for new users
+
+## What's inside
+
+**Cybersecurity** — Kali's default live toolset plus `kali-tools-top10`
+(nmap, Wireshark, Metasploit, Burp Suite, sqlmap, John, Hydra, Aircrack-ng,
+Responder-class tools) and `seclists` wordlists.
+
+**Privacy**
+- Tor, Tor Browser launcher, torsocks, proxychains4, OnionShare
+- WireGuard + OpenVPN (with NetworkManager plugins), dnscrypt-proxy
+  (encrypted DNS, enabled at boot)
+- Randomized MAC addresses on Wi-Fi and Ethernet (NetworkManager config)
+- KeePassXC, GnuPG, LUKS/cryptsetup, ZuluCrypt (opens VeraCrypt volumes),
+  pwgen, diceware
+- mat2 + ExifTool (strip file metadata), secure-delete, BleachBit
+- ufw firewall: enabled at boot, default deny incoming
+- Firefox ESR policies: telemetry/Pocket/studies off, tracking
+  protection on, HTTPS-only forced, no login saving by default
+- Firejail sandboxing, Pidgin + OTR for encrypted chat
+
+Tor is installed but **not** auto-started. Start it when you want it:
+`sudo systemctl start tor`, then run apps through `torsocks` or
+`proxychains4`.
+
+## Honest limits
+
+- This is a hardened Kali, not Tails or Whonix. It does not route all
+  traffic through Tor by default, and no OS makes you anonymous by
+  itself — it gives you the tools and sane defaults.
+- A live ISO is amnesic: without a persistence partition, nothing is
+  saved between reboots. That's a privacy feature; if you want storage,
+  set up **encrypted persistence** on the USB after flashing (Kali docs
+  cover this) so what you keep is encrypted at rest.
+- Tor Browser launcher downloads the actual browser on first run
+  (needs internet once).
+- `seclists` is hundreds of MB. Delete the last line of
+  `overlay/kali-config/variant-r4ptor/package-lists/security.list.chroot`
+  before building if you want a slimmer ISO.
+
+## How it's built
+
+Uses Kali's official live-build system — the same one the Kali team
+builds releases with:
+[Kali docs — Creating a Custom Kali ISO](https://www.kali.org/docs/development/live-build-a-custom-kali-iso/)
+
+The `overlay/` folder in this project mirrors the `kali-live/` repo
+layout. You copy it over a fresh clone, create the `hacker` variant
+from the default one, drop in the extra package lists, and run
+`build.sh`. The overlay contains:
+
+- `kali-config/common/includes.chroot/` — theme files, wallpaper,
+  NetworkManager + Firefox privacy configs, default user settings
+- `kali-config/common/hooks/` — `050-hacker-theme.chroot` (activates
+  GRUB/Plymouth themes, green prompt) and `060-privacy.chroot`
+  (firewall + encrypted DNS at boot). If your clone puts hooks in a
+  `hooks/live/` subfolder, move them there instead.
+- `kali-config/variant-r4ptor/package-lists/` — extra packages:
+  `hacker` (eye candy), `privacy`, `security`
+
+## Build route A — Kali VM (what Kali's docs recommend)
+
+On any machine with a Kali VM (VirtualBox/VMware, ~40 GB disk):
+
+```bash
+sudo apt update && sudo apt install -y git live-build cdebootstrap curl
+git clone https://gitlab.com/kalilinux/build-scripts/kali-live.git
+cd kali-live
+cp -r kali-config/variant-default kali-config/variant-r4ptor
+# copy this project's overlay/ over the kali-live folder, merging
+./build.sh -v r4ptor -H r4ptor
+```
+
+Run `./build.sh --help` first to confirm the flags on your clone
+(there is no `--verbose` flag; set `DEBUG=1` in the environment if
+you need verbose output). The finished ISO lands in `output/`.
+
+## Build route B — your ZimaOS server (Docker)
+
+Your server quirk applies: Docker needs `sudo`, and `/DATA` isn't
+writable by your user, so make the folder with sudo and chown it first.
+Run `sudo -v` before pasting anything multi-line.
+
+```bash
+sudo mkdir -p ~/kali-build && sudo chown -R tripledino ~/kali-build
+sudo docker run --privileged -it --name kali-build -v ~/kali-build:/build kalilinux/kali-rolling bash
+```
+
+Inside the container:
+
+```bash
+apt update && apt install -y git live-build cdebootstrap curl
+cd /build
+git clone https://gitlab.com/kalilinux/build-scripts/kali-live.git
+cd kali-live
+cp -r kali-config/variant-default kali-config/variant-r4ptor
+# copy this project's overlay/ contents over this folder, merging
+./build.sh -v r4ptor -H r4ptor
+```
+
+The ISO appears in `kali-live/output/` inside the shared folder, so
+it's waiting at `~/kali-build/kali-live/output/` on the server when
+the build finishes.
+
+Expect the build to download several GB and take a while (rough
+estimate: 30–90 minutes depending on connection and CPU, ~25 GB free
+space to be safe).
+
+### Known gotcha — the loadlin failure (hit building R4PTOR, 2026-11-28)
+
+The `loadlin` package was removed from kali-rolling on 2026-11-24
+(Debian dropped it as unmaintained), but live-build still defaults
+to including it when the debian-installer is enabled, so a build
+dies near the end at `lb binary_loadlin` with
+`E: Package 'loadlin' has no installation candidate`
+([Kali bug 0009990](https://bugs.kali.org/view.php?id=9990)).
+Fix: in the build tree, set `LB_LOADLIN="false"` in
+`config/binary`, then resume with `lb build` directly (not
+build.sh, which would regenerate the config). live-build skips the
+stages it already finished, and the ISO lands in the kali-live
+folder as `live-image-amd64.hybrid.iso` — rename it to taste.
+Tip: run the resume detached so closing the terminal can't kill
+it: `sudo docker exec -d kali-build bash -c 'cd /build/kali-live && lb build > /build/r4ptor-build.log 2>&1'`, then watch the log file.
+
+R4PTOR itself was built exactly this way on 2026-11-29: 5.6 GB ISO,
+SHA256 `c9770d3e2d8485d90ad01d3af0e8baabc118e191126c65177a8787d7e11e4693`.
+
+## After the build
+
+1. Test the ISO in a VM first — check the GRUB theme, boot splash,
+   wallpaper, and that a terminal opens green-on-black.
+2. Flash to USB with Balena Etcher or `dd`, optionally add an
+   encrypted persistence partition.
+3. First boot checks: `sudo ufw status`, confirm your MAC address is
+   randomized on Wi-Fi (`ip link`), and launch Tor Browser once while
+   online so it can download.
+
+## Changing things
+
+- **More/fewer tools:** edit the three files in
+  `overlay/kali-config/variant-r4ptor/package-lists/`.
+- **Different wallpaper:** replace
+  `overlay/.../usr/share/backgrounds/hacker-green.png` and the GRUB
+  theme's `background.png` (keep the same filenames).
+- **Colors:** the hex values live in the GRUB `theme.txt`, the
+  Plymouth `.script`, `HackerGreen.theme`, and `terminalrc`.
